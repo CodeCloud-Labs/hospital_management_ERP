@@ -1,0 +1,10 @@
+{
+  "description": "Streamline project management and collaboration for teams, enhancing productivity and communication through intuitive task tracking and real-time updates.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
